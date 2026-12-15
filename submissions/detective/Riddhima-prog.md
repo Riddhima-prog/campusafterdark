@@ -6,8 +6,8 @@
 - **Updated coordinates:** `(400.0, 200.0)`
 
 ## Before (`X = 320.0, Y = 200.0`)
-<img width="959" height="470" alt="ss3" src="https://github.com/user-attachments/assets/320b3e0d-be49-40b1-a061-7be93369ce52" />
 
+<img width="959" height="503" alt="Screenshot 2026-12-15 010120" src="https://github.com/user-attachments/assets/d4591343-3174-41c4-977f-f2e3acbd6f06" />
 
 
 ## After (`X = 400.0, Y = 200.0`)
