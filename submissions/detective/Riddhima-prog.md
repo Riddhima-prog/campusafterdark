@@ -11,7 +11,7 @@
 
 
 ## After (`X = 400.0, Y = 200.0`)
-<img width="959" height="497" alt="ss1" src="https://github.com/user-attachments/assets/8471f19c-b17b-4b1a-bce5-afea8bdcbbc6" />
+<img width="944" height="506" alt="after" src="https://github.com/user-attachments/assets/a2f66de3-e2f5-464a-81e7-65a31f0af630" />
 
 
 
